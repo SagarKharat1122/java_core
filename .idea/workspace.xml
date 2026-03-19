@@ -5,65 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="67864769-3c7a-423e-896f-637986bff727" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/JAVA_CORE.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Coring_Java/Coring_Java.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Coring_Java/src/Abstraction/Kharat_Sons.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Coring_Java/src/Abstraction/Sagar.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Coring_Java/src/Abstraction/Sanket.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Coring_Java/src/Collection_Framework/Array_list_demo.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Coring_Java/src/Collection_Framework/ComparatorDemo.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Coring_Java/src/Collection_Framework/Cursor_demo.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Coring_Java/src/Collection_Framework/QueueDemo.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Coring_Java/src/Collection_Framework/Set1.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Coring_Java/src/Collection_Framework/Stringusing.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Coring_Java/src/Collection_Framework/removeduplicates.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Coring_Java/src/Main.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Coring_Java/src/Multithreaded.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Coring_Java/src/STAR_PRINTING_CORE_LOOPS/Print_REC.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Coring_Java/src/ThreadMulti.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Coring_Java/src/Thread_prevention/counter.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Coring_Java/src/Thread_prevention/yield1.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Coring_Java/src/Threading.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Coring_Java/src/ThreadingDemo/Main.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Coring_Java/src/ThreadingDemo/Thread1.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Coring_Java/src/array.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Project_1/Project_1.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Project_1/src/Admin.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Project_1/src/Billing_Car.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Project_1/src/CarName.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Project_1/src/Main.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Coring_Java/Abstraction/Kharat_Sons.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Coring_Java/Abstraction/Sagar.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Coring_Java/Abstraction/Sanket.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Coring_Java/Collection_Framework/Array_list_demo.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Coring_Java/Collection_Framework/ComparatorDemo.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Coring_Java/Collection_Framework/Cursor_demo.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Coring_Java/Collection_Framework/QueueDemo.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Coring_Java/Collection_Framework/Set1.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Coring_Java/Collection_Framework/Stringusing.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Coring_Java/Collection_Framework/Student.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Coring_Java/Collection_Framework/removeduplicates.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Coring_Java/Main.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Coring_Java/Multithreaded.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Coring_Java/STAR_PRINTING_CORE_LOOPS/Print_REC.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Coring_Java/ThreadMulti.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Coring_Java/Thread_prevention/Test.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Coring_Java/Thread_prevention/Washing.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Coring_Java/Thread_prevention/counter.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Coring_Java/Thread_prevention/yield1.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Coring_Java/Threading.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Coring_Java/ThreadingDemo/Main.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Coring_Java/ThreadingDemo/Thread1.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Coring_Java/array.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Project_1/Admin.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Project_1/Billing_Car.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Project_1/CarName.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Project_1/Main.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Coring_Java/src/Collection_Framework/ComparatorDemo.java" beforeDir="false" afterPath="$PROJECT_DIR$/Coring_Java/src/Collection_Framework/ComparatorDemo.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -126,7 +69,7 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "master",
+    "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "D:/Sagar Techy/JAVA_CORE",
     "onboarding.tips.debug.path": "D:/Sagar Techy/JAVA_CORE/Coring_Java/src/Main.java",
@@ -234,11 +177,6 @@
           <url>file://$PROJECT_DIR$/Coring_Java/src/Main.java</url>
           <line>8</line>
           <option name="timeStamp" value="4" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/Coring_Java/src/Collection_Framework/ComparatorDemo.java</url>
-          <line>40</line>
-          <option name="timeStamp" value="5" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
